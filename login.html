@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Nexgile FactoryIQ</title>
+    <link rel="stylesheet" href="/login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="brand-section">
+            <div class="brand-icon">N</div>
+            <h1>NEXGILE</h1>
+            <p>FACTORYIQ</p>
+            <div class="brand-line"></div>
+            <h2>Manufacturing<br>Excellence Portal</h2>
+            <p class="brand-description">
+                Smart manufacturing visibility, quality,
+                project tracking and operational excellence.
+            </p>
+        </div>
+
+        <div class="login-section">
+            <div class="login-box">
+
+                <div class="welcome-text">
+                    <span class="welcome-label" id="welcomeLabel">WELCOME BACK</span>
+                    <h2 id="formTitle">Sign in to your account</h2>
+                    <p id="formDescription">Enter your registered email and password.</p>
+                </div>
+
+                <form id="authForm" novalidate>
+
+                    <div id="nameField" class="hidden">
+                        <label for="fullName">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                        >
+                    </div>
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <label for="password">Password</label>
+
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                            minlength="8"
+                        >
+                        <button type="button" id="togglePassword" aria-label="Show password">
+                            Show
+                        </button>
+                    </div>
+
+                    <p id="errorMessage" role="alert" aria-live="polite"></p>
+
+                    <button type="submit" id="submitButton" class="login-button">
+                        Sign In →
+                    </button>
+
+                    <p class="switch-text" id="switchText">
+                        Don't have an account?
+                        <a href="#" id="switchMode">Create Account</a>
+                    </p>
+
+                </form>
+
+                <div class="demo-info">
+                    <h4>Getting Started</h4>
+                    <p>New to FactoryIQ? Click <strong>Create Account</strong> above to register with your own name, email, and password (at least 8 characters).</p>
+                </div>
+
+                <p class="footer-text">
+                    © 2026 Nexgile FactoryIQ. All rights reserved.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/login.js"></script>
+</body>
+</html>
